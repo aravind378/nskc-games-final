@@ -1,0 +1,344 @@
+/* Reset and layout */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cherry Bomb One", system-ui;
+}
+
+
+
+.level-count {
+    font-size: 55px;
+    font-weight: 700;
+    color: firebrick;
+    margin-top: -20px;
+    z-index: 9999;
+}
+
+
+.game-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    z-index: 999;
+    padding: 40px 20px;
+    background: linear-gradient(to bottom, #87ceeb 60%, #6bbf59 100%);
+}
+
+.complete {
+    width:30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 10px solid #a66d23;
+    border-radius: 20px;
+    background-color: #eae2c5;
+    z-index: 999;
+    gap: 10px;
+    padding: 20px;
+    position: relative;
+    padding-top: 80px;
+    margin-top: 135px;
+}
+
+.level-complete {
+    position: absolute;
+    z-index: 999;
+    width: 110% !important;
+    top: -250px;
+}
+
+.level-show {
+    font-size: 28px;
+    color: #a66d23;
+}
+.score {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    width: 85%;
+}
+.score-head {
+    color: #a66d23;
+    font-size: 24px;
+}
+.score-value {
+    width: 70%;
+    text-align: center;
+    background-color: #a66d23;
+    color: #eae2c5;
+    padding: 2px 16px 5px;
+    border-radius: 20px;
+    font-size: 22px;
+}
+
+
+
+.treasure {
+    display: flex;
+    width: 55%;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.coin, .diamond {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    width: 50%;
+    background-color: #a66d23;
+    padding: 2px 16px 5px;
+    border-radius: 20px;
+}
+.coin img, .diamond img {
+    width: 55%;
+    height: fit-content;
+   
+}
+.coin p, .diamond p {
+    text-align: end;
+    width: 85%;
+    font-size: 22px;
+    color: #eae2c5;
+}
+
+
+
+
+.quest {
+    color: white;
+    font-size: 44px;
+}
+
+
+
+
+.next {
+    padding: 8px;
+    border-radius: 15px;
+    background-color:#6bbf59;
+    z-index: 999;
+    width: 50%;
+    cursor: pointer;
+}
+.next-btn {
+    padding: 0px 20px 4px;
+    font-size: 28px;
+    width: 100%;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    color: white;
+    background-color: green;
+    cursor: pointer;
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+.home-replay {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+.home {
+    padding: 8px;
+    border-radius: 15px;
+    background-color:#ed81a0;
+    z-index: 999;
+    width: 50%;
+    cursor: pointer;
+}
+.home-btn {
+    padding: 0px 20px 4px;
+    font-size: 24px;
+    width: 100%;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    color: white;
+    background-color: #b94667;
+    cursor: pointer;
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+.replay {
+    padding: 8px;
+    border-radius: 15px;
+    background-color:#ed81a0;
+    z-index: 999;
+    width: 50%;
+    cursor: pointer;
+}
+.replay-btn {
+    padding: 0px 20px 4px;
+    font-size: 24px;
+    width: 100%;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    color: white;
+    background-color: #b94667;
+    cursor: pointer;
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+
+
+
+.ending {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 0;
+}
+.desktop-start {
+    width: 100%;
+    opacity: 0.3;
+    z-index: 0;
+
+}
+
+
+
+@media screen and (min-width:320px) and (max-width:768px) 
+{
+
+    .level-count {
+        font-size: 30px;
+        margin-top: -40px;
+    }
+
+    .game-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 20px;
+        height: 100vh;
+    }
+    
+    .complete {
+        margin-top: 100px;
+        padding-top: 60px;
+        width: 90%;
+    }
+    
+    .level-show {
+        font-size: 24px;
+    }
+    .score-head{
+        font-size: 20px;
+    }
+    .score-value {
+        font-size: 16px;
+        width: 100%;
+    }
+    .treasure {
+        width: unset;
+    }
+    .coin, .diamond {
+        width: 60%;
+    }
+    .coin p, .diamond p {
+        font-size: 16px;
+    }
+
+    .next {
+        width: 100%;
+        margin-top: 10px;
+    }
+    .next-btn {
+        font-size: 20px;
+    }
+    .home {
+        border-radius: 10px;
+        padding: 5px;
+    }
+    .home-btn {
+        padding: 0px 14px 3px;
+        font-size: 15px;
+        border-radius: 7px;
+    }
+    .replay {
+        padding: 5px;
+        border-radius: 10px;
+    }
+    .replay-btn {
+        font-size: 15px;
+        border-radius: 7px;
+        padding: 0px 14px 3px;
+    }
+
+    .desktop-start {
+        opacity: 1;
+    }   
+}
+
+
+@media screen and (min-width:320px) and (max-width:374px) 
+{
+
+    .level-complete {
+        top: -132px;
+    }
+    .treasure {
+        justify-content: space-evenly !important;
+    }
+    .coin, .diamond {
+        width: 44% !important;
+    }
+    .coin img, .diamond img {
+        width: 45% !important;
+    }
+
+}
+
+@media screen and (min-width:375px) and (max-width:424px) 
+{
+
+    .level-complete {
+        top: -172px;
+    }
+    .treasure {
+        justify-content: space-evenly !important;
+    }
+    .coin, .diamond {
+        width: 36% !important;
+    }
+    .coin img, .diamond img {
+        width: 45% !important;
+    }
+
+}
+
+@media screen and (min-width:425px) and (max-width:500px) 
+{
+
+    .level-complete {
+        top: -196px;
+    }
+    .treasure {
+        justify-content: space-evenly !important;
+    }
+    .coin, .diamond {
+        width: 30% !important;
+    }
+    .coin img, .diamond img {
+        width: 45% !important;
+    }
+
+}
